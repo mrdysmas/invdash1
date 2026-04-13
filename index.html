@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Inventory Dashboard</h1>
+    <span class="updated" id="updated-time"></span>
+  </header>
+
+  <div class="cards">
+    <div class="card alert">
+      <div class="number" id="count-reorder">—</div>
+      <div class="label">Needs Reorder</div>
+    </div>
+    <div class="card ok">
+      <div class="number" id="count-stocked">—</div>
+      <div class="label">Stocked</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Items Below Reorder Point</h2>
+    <div id="reorder-list"></div>
+  </section>
+
+  <section>
+    <h2>Items by Supplier</h2>
+    <table>
+      <tbody id="supplier-table"></tbody>
+    </table>
+  </section>
+
+  <script>
+    document.getElementById('updated-time').textContent =
+      'Updated: ' + new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  </script>
+  <script src="app.js"></script>
+
+</body>
+</html>

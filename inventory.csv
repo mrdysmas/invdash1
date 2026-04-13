@@ -1,0 +1,16 @@
+product,qty,reorder_point,supplier,category,last_updated,active
+Widget A,45,20,Acme Corp,Parts,2026-04-10,Yes
+Widget B,8,25,Acme Corp,Parts,2026-04-10,Yes
+Widget C,100,15,Acme Corp,Parts,2026-04-11,Yes
+Gadget X,150,50,Beta Inc,Electronics,2026-04-12,Yes
+Gadget Y,3,15,Beta Inc,Electronics,2026-04-11,Yes
+Gadget Z,22,30,Beta Inc,Electronics,2026-04-12,Yes
+Fastener Alpha,500,100,Gamma LLC,Hardware,2026-04-10,Yes
+Fastener Beta,75,80,Gamma LLC,Hardware,2026-04-11,Yes
+Connector A,200,50,Delta Co,Electronics,2026-04-12,Yes
+Connector B,3,10,Delta Co,Electronics,2026-04-10,Yes
+Bracket Large,0,5,Gamma LLC,Hardware,2026-04-09,Yes
+Bracket Small,88,25,Gamma LLC,Hardware,2026-04-12,Yes
+Sensor Unit,12,20,Delta Co,Electronics,2026-04-11,Yes
+Power Cell,180,75,Acme Corp,Parts,2026-04-12,Yes
+Cable Kit,35,40,Delta Co,Electronics,2026-04-10,Yes
